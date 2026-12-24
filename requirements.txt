@@ -1,0 +1,20 @@
+# Everything the runner, the interface, the preprocessing and the tests need.
+# Tested together with Python 3.12. Blender's own Python is separate: see README.md.
+numpy==2.4.4
+pandas==3.0.2
+# Multi-dimensional Sobol sequences.
+scipy==1.17.1
+# Reads PHANTOM dumps.
+sarracen==1.3.1
+# Surface envelope of the grains (Code/viz/envelope.py).
+scikit-image==0.26.0
+# Terminal interface (sobol/tui.py).
+textual==8.2.6
+# Side-by-side render comparison (sobol/render_compare.py).
+Pillow==12.2.0
+# Saltelli sampling and variance-based analysis (--saltelli-n, Analysis.py --method saltelli).
+SALib==1.5.2
+# Plots (sobol/Analysis/).
+matplotlib==3.10.9
+# Tests (sobol/tests/).
+pytest==9.1.1

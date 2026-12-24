@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# This machine's settings (written by sobol/setup_paths.py)
+/Code/local_paths.json
+
+# Default output folders
+/data/
+/runs/
+/sobol_mass_runs/
+Analysis/out/
+
+# PHANTOM programs and build files copied into sobol/
+/sobol/phantom
+/sobol/phantomsetup
+/sobol/phantommoddump
+/sobol/phantomflyby
+/sobol/phantomclumps
+/sobol/phantomanalysis
+/sobol/phantom_version
+/sobol/bin/
+*.o
+*.mod
+
+# PHANTOM run output
+*.ev
+*.tmp
+
+# Recorded runs that the tests and the example need
+!sobol/tests/fixtures/**/*.ev
+!example/**
+
+# Made on request: sobol/tests/fixtures/README.md
+/sobol/tests/fixtures/sink_np300/

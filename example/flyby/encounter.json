@@ -1,0 +1,9 @@
+{
+  "mode": "hyperbola",
+  "rp_km": 30000.0,
+  "vinf_kms": 6.0,
+  "start_sep_km": 400000.0,
+  "perturber_earth_masses": 1.0,
+  "body_key": "np300_srho1_763a91d240f0",
+  "n_kept": 391
+}

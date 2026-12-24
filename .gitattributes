@@ -1,0 +1,7 @@
+# Tools on Windows must not introduce CRLF into files that Linux programs read.
+* text=auto eol=lf
+*.png binary
+*.blend binary
+*.exr binary
+# PHANTOM dumps have no extension.
+sobol_[0-9][0-9][0-9][0-9][0-9] binary

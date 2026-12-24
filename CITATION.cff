@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and PHANTOM (Price et al. 2018)."
+title: "Apophis DEM: simulate and render rubble-pile flybys with PHANTOM"
+type: software
+version: "1.0"
+date-released: 2026-12-24
+license: GPL-3.0-or-later
+repository-code: "https://github.com/TOADSILIKETHEM/apophis-dem"
+authors:
+  - family-names: Boyle
+    given-names: Max
+    affiliation: Monash University
+  - family-names: Eng
+    given-names: Mia
+    affiliation: Monash University
+references:
+  - type: article
+    title: "Phantom: A Smoothed Particle Hydrodynamics and Magnetohydrodynamics Code for Astrophysics"
+    authors:
+      - family-names: Price
+        given-names: Daniel J.
+      - name: "et al."
+    journal: "Publications of the Astronomical Society of Australia"
+    volume: 35
+    start: e031
+    year: 2018
+    doi: 10.1017/pasa.2018.25
